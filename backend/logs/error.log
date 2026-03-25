@@ -1,0 +1,103 @@
+2026-03-02 21:53:11 [ERROR] Failed to start server {"error":"Access denied for user 'root'@'localhost' (using password: YES)"}
+2026-03-02 21:53:29 [ERROR] Failed to start server {"error":"Access denied for user 'root'@'localhost' (using password: YES)"}
+2026-03-04 21:57:13 [ERROR] Error: Cannot add or update a child row: a foreign key constraint fails (`campus_wifi`.`logs`, CONSTRAINT `fk_log_device` FOREIGN KEY (`device_id`) REFERENCES `devices` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+    at PromisePool.query (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/mysql2/lib/promise/pool.js:36:22)
+    at Object.create (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/models/log.model.js:7:37)
+    at removeDevice (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/controllers/device.controller.js:87:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {"status":500,"path":"/api/devices/5","method":"DELETE"}
+2026-03-04 22:00:37 [ERROR] Error: Cannot add or update a child row: a foreign key constraint fails (`campus_wifi`.`logs`, CONSTRAINT `fk_log_device` FOREIGN KEY (`device_id`) REFERENCES `devices` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+    at PromisePool.query (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/mysql2/lib/promise/pool.js:36:22)
+    at Object.create (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/models/log.model.js:7:37)
+    at removeDevice (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/controllers/device.controller.js:87:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {"status":500,"path":"/api/devices/6","method":"DELETE"}
+2026-03-04 22:04:32 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":8176,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:32:39 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":8754,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:32:56 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":10496,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:33:14 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":8988,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:34:36 [ERROR] Redis error {"error":""}
+2026-03-06 15:34:36 [ERROR] Redis error {"error":""}
+2026-03-06 15:51:47 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":9786,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:02:23 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":10906,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:03:09 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":9856,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:08:55 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":7734,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:09:17 [ERROR] Redis error {"error":""}
+2026-03-06 17:12:16 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":12656,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 17:50:51 [ERROR] Redis error {"error":""}
+2026-03-13 15:24:25 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-13 15:24:27 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-13 15:24:27 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-13 15:24:32 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-13 15:24:34 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-13 15:24:34 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-25 08:38:56 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-25 08:38:57 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-25 08:38:57 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-25 08:39:02 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-25 08:39:04 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-25 08:39:04 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-25 08:39:09 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-25 08:39:11 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+

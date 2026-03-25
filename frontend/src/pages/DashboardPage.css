@@ -1,0 +1,137 @@
+.dash-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(14, 165, 233, 0.1));
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.dash-welcome {
+    font-size: 1.8rem;
+    margin-bottom: 4px;
+}
+
+.dash-welcome span {
+    color: #818cf8;
+}
+
+.dash-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+@media(max-width: 768px) {
+    .dash-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.stat-icon {
+    margin-bottom: 8px;
+}
+
+.device-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.device-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: var(--bg-glass);
+    border-radius: var(--radius-md);
+}
+
+.device-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.device-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.device-mac {
+    font-size: 0.75rem;
+    font-family: monospace;
+}
+
+.log-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.log-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    background: var(--bg-glass);
+    border-radius: var(--radius-sm);
+}
+
+.log-action {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.log-login {
+    color: #4ade80;
+}
+
+.log-logout {
+    color: #94a3b8;
+}
+
+.log-register {
+    color: #818cf8;
+}
+
+.log-device_added {
+    color: #38bdf8;
+}
+
+.log-device_removed {
+    color: #f87171;
+}
+
+.log-session_invalidated {
+    color: #fbbf24;
+}
+
+.log-time {
+    font-size: 0.78rem;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.info-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.info-value {
+    font-size: 0.9rem;
+    font-weight: 500;
+}

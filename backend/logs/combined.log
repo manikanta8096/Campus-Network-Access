@@ -1,0 +1,705 @@
+2026-03-02 21:53:11 [ERROR] Failed to start server {"error":"Access denied for user 'root'@'localhost' (using password: YES)"}
+2026-03-02 21:53:29 [ERROR] Failed to start server {"error":"Access denied for user 'root'@'localhost' (using password: YES)"}
+2026-03-02 21:54:51 [INFO] ✅ MySQL connected successfully
+2026-03-02 21:54:51 [INFO] ✅ Redis connected
+2026-03-02 21:54:51 [INFO] ✅ Redis ping successful
+2026-03-02 21:54:51 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-02 22:09:34 [INFO] ✅ MySQL connected successfully
+2026-03-02 22:09:34 [INFO] ✅ Redis connected
+2026-03-02 22:09:34 [INFO] ✅ Redis ping successful
+2026-03-02 22:09:34 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 21:33:43 [INFO] ✅ MySQL connected successfully
+2026-03-04 21:33:43 [INFO] ✅ Redis connected
+2026-03-04 21:33:43 [INFO] ✅ Redis ping successful
+2026-03-04 21:33:43 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 21:46:02 [INFO] ✅ MySQL connected successfully
+2026-03-04 21:46:02 [INFO] ✅ Redis connected
+2026-03-04 21:46:02 [INFO] ✅ Redis ping successful
+2026-03-04 21:46:02 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 21:46:39 [INFO] ✅ MySQL connected successfully
+2026-03-04 21:46:39 [INFO] ✅ Redis connected
+2026-03-04 21:46:39 [INFO] ✅ Redis ping successful
+2026-03-04 21:46:39 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 21:46:41 [INFO] ✅ MySQL connected successfully
+2026-03-04 21:46:41 [INFO] ✅ Redis connected
+2026-03-04 21:46:41 [INFO] ✅ Redis ping successful
+2026-03-04 21:46:41 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 21:50:45 [WARN] Failed to execute iptables grant for ::1: Command failed: sudo iptables -t nat -I PREROUTING 1 -s ::1 -p tcp --dport 80 -j ACCEPT
+iptables v1.8.11 (nf_tables): host/network `::1' not found
+Try `iptables -h' or 'iptables --help' for more information.
+
+2026-03-04 21:51:47 [WARN] Failed to execute iptables grant for ::1: Command failed: sudo iptables -t nat -I PREROUTING 1 -s ::1 -p tcp --dport 80 -j ACCEPT
+iptables v1.8.11 (nf_tables): host/network `::1' not found
+Try `iptables -h' or 'iptables --help' for more information.
+
+2026-03-04 21:56:51 [WARN] Failed to execute iptables grant for ::1: Command failed: sudo iptables -t nat -I PREROUTING 1 -s ::1 -p tcp --dport 80 -j ACCEPT
+iptables v1.8.11 (nf_tables): host/network `::1' not found
+Try `iptables -h' or 'iptables --help' for more information.
+
+2026-03-04 21:57:13 [ERROR] Error: Cannot add or update a child row: a foreign key constraint fails (`campus_wifi`.`logs`, CONSTRAINT `fk_log_device` FOREIGN KEY (`device_id`) REFERENCES `devices` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+    at PromisePool.query (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/mysql2/lib/promise/pool.js:36:22)
+    at Object.create (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/models/log.model.js:7:37)
+    at removeDevice (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/controllers/device.controller.js:87:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {"status":500,"path":"/api/devices/5","method":"DELETE"}
+2026-03-04 21:57:43 [WARN] Failed to execute iptables grant for ::1: Command failed: sudo iptables -t nat -I PREROUTING 1 -s ::1 -p tcp --dport 80 -j ACCEPT
+iptables v1.8.11 (nf_tables): host/network `::1' not found
+Try `iptables -h' or 'iptables --help' for more information.
+
+2026-03-04 22:00:20 [WARN] Failed to execute iptables grant for ::1: Command failed: sudo iptables -t nat -I PREROUTING 1 -s ::1 -p tcp --dport 80 -j ACCEPT
+iptables v1.8.11 (nf_tables): host/network `::1' not found
+Try `iptables -h' or 'iptables --help' for more information.
+
+2026-03-04 22:00:37 [ERROR] Error: Cannot add or update a child row: a foreign key constraint fails (`campus_wifi`.`logs`, CONSTRAINT `fk_log_device` FOREIGN KEY (`device_id`) REFERENCES `devices` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+    at PromisePool.query (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/mysql2/lib/promise/pool.js:36:22)
+    at Object.create (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/models/log.model.js:7:37)
+    at removeDevice (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/src/controllers/device.controller.js:87:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {"status":500,"path":"/api/devices/6","method":"DELETE"}
+2026-03-04 22:03:31 [INFO] ✅ MySQL connected successfully
+2026-03-04 22:03:31 [INFO] ✅ Redis connected
+2026-03-04 22:03:31 [INFO] ✅ Redis ping successful
+2026-03-04 22:03:31 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 22:03:49 [INFO] ✅ MySQL connected successfully
+2026-03-04 22:03:49 [INFO] ✅ Redis connected
+2026-03-04 22:03:49 [INFO] ✅ Redis ping successful
+2026-03-04 22:03:49 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 22:04:10 [INFO] ✅ MySQL connected successfully
+2026-03-04 22:04:10 [INFO] ✅ Redis connected
+2026-03-04 22:04:10 [INFO] ✅ Redis ping successful
+2026-03-04 22:04:10 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-04 22:04:24 [INFO] ✅ MySQL connected successfully
+2026-03-04 22:04:24 [INFO] ✅ Redis connected
+2026-03-04 22:04:24 [INFO] ✅ Redis ping successful
+2026-03-04 22:04:32 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":8176,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-04 22:04:32 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:03:38 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:03:38 [INFO] ✅ Redis connected
+2026-03-05 18:03:38 [INFO] ✅ Redis ping successful
+2026-03-05 18:03:38 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:03:38 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:07:01 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:07:01 [INFO] ✅ Redis connected
+2026-03-05 18:07:01 [INFO] ✅ Redis ping successful
+2026-03-05 18:07:01 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:07:01 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:13:55 [WARN] Failed to execute ipset grant for ::1: Command failed: sudo ipset add auth_users ::1
+sudo: timed out reading password
+sudo: a password is required
+
+2026-03-05 18:14:06 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:14:06 [INFO] ✅ Redis connected
+2026-03-05 18:14:06 [INFO] ✅ Redis ping successful
+2026-03-05 18:14:06 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:14:06 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:24:17 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:24:17 [INFO] ✅ Redis connected
+2026-03-05 18:24:17 [INFO] ✅ Redis ping successful
+2026-03-05 18:24:17 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:24:17 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:24:33 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:24:33 [INFO] ✅ Redis connected
+2026-03-05 18:24:33 [INFO] ✅ Redis ping successful
+2026-03-05 18:24:33 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:24:33 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:29:16 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:29:16 [INFO] ✅ Redis connected
+2026-03-05 18:29:16 [INFO] ✅ Redis ping successful
+2026-03-05 18:29:16 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:29:16 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:44:00 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:44:00 [INFO] ✅ Redis connected
+2026-03-05 18:44:00 [INFO] ✅ Redis ping successful
+2026-03-05 18:44:00 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:44:00 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 18:50:33 [WARN] Failed to execute ipset grant for ::ffff:10.42.0.226: Command failed: sudo ipset add auth_users ::ffff:10.42.0.226
+ipset v7.22: Syntax error: cannot parse ::ffff:10.42.0.226: resolving to IPv4 address failed
+
+2026-03-05 18:53:42 [INFO] ✅ MySQL connected successfully
+2026-03-05 18:53:42 [INFO] ✅ Redis connected
+2026-03-05 18:53:42 [INFO] ✅ Redis ping successful
+2026-03-05 18:53:42 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 18:53:42 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:03:18 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:03:18 [INFO] ✅ Redis connected
+2026-03-05 21:03:18 [INFO] ✅ Redis ping successful
+2026-03-05 21:03:18 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:03:18 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:10:27 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:10:27 [INFO] ✅ Redis connected
+2026-03-05 21:10:27 [INFO] ✅ Redis ping successful
+2026-03-05 21:10:27 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:10:27 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:13:43 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:13:43 [INFO] ✅ Redis connected
+2026-03-05 21:13:43 [INFO] ✅ Redis ping successful
+2026-03-05 21:13:43 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:13:43 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:20:00 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:20:00 [INFO] ✅ Redis connected
+2026-03-05 21:20:00 [INFO] ✅ Redis ping successful
+2026-03-05 21:20:00 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:20:00 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:22:00 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-05 21:22:00 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-05 21:22:22 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-05 21:22:22 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-05 21:23:17 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:23:17 [INFO] ✅ Redis connected
+2026-03-05 21:23:17 [INFO] ✅ Redis ping successful
+2026-03-05 21:23:17 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:23:17 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:23:39 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-05 21:23:39 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-05 21:23:52 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-05 21:23:52 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-05 21:29:49 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:29:49 [INFO] ✅ Redis connected
+2026-03-05 21:29:49 [INFO] ✅ Redis ping successful
+2026-03-05 21:29:49 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:29:49 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:45:45 [INFO] [FIREWALL] Login from IP: 10.42.0.121 (raw: 10.42.0.121) | X-Forwarded-For: undefined
+2026-03-05 21:45:45 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.121 — ipset: ok
+2026-03-05 21:47:26 [INFO] [FIREWALL] Login from IP: 10.42.0.222 (raw: 10.42.0.222) | X-Forwarded-For: undefined
+2026-03-05 21:47:26 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.222 — ipset: ok
+2026-03-05 21:50:15 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:50:15 [INFO] ✅ Redis connected
+2026-03-05 21:50:15 [INFO] ✅ Redis ping successful
+2026-03-05 21:50:15 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:50:15 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:55:46 [INFO] ✅ MySQL connected successfully
+2026-03-05 21:55:46 [INFO] ✅ Redis connected
+2026-03-05 21:55:46 [INFO] ✅ Redis ping successful
+2026-03-05 21:55:46 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 21:55:46 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 21:58:16 [INFO] [FIREWALL] Login from IP: 10.42.0.121 (raw: 10.42.0.121) | X-Forwarded-For: undefined
+2026-03-05 21:58:16 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.121 — ipset: ok
+2026-03-05 22:01:29 [INFO] ✅ MySQL connected successfully
+2026-03-05 22:01:29 [INFO] ✅ Redis connected
+2026-03-05 22:01:29 [INFO] ✅ Redis ping successful
+2026-03-05 22:01:29 [INFO] ✅ Kafka Producer connected successfully
+2026-03-05 22:01:29 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-05 22:02:40 [INFO] [FIREWALL] Login from IP: 10.42.0.121 (raw: 10.42.0.121) | X-Forwarded-For: undefined
+2026-03-05 22:02:40 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.121 — ipset: ok
+2026-03-06 14:34:04 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:34:04 [INFO] ✅ Redis connected
+2026-03-06 14:34:04 [INFO] ✅ Redis ping successful
+2026-03-06 14:34:04 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:34:04 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 14:36:01 [INFO] [FIREWALL] Login from IP: 10.42.0.121 (raw: 10.42.0.121) | X-Forwarded-For: undefined
+2026-03-06 14:36:01 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.121 — ipset: ok
+2026-03-06 14:40:53 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:40:53 [INFO] ✅ Redis connected
+2026-03-06 14:40:53 [INFO] ✅ Redis ping successful
+2026-03-06 14:40:53 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:40:53 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 14:43:18 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:43:18 [INFO] ✅ Redis connected
+2026-03-06 14:43:18 [INFO] ✅ Redis ping successful
+2026-03-06 14:43:18 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:43:30 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:43:30 [INFO] ✅ Redis connected
+2026-03-06 14:43:30 [INFO] ✅ Redis ping successful
+2026-03-06 14:43:30 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:43:37 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:43:37 [INFO] ✅ Redis connected
+2026-03-06 14:43:37 [INFO] ✅ Redis ping successful
+2026-03-06 14:43:37 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:43:50 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:43:50 [INFO] ✅ Redis connected
+2026-03-06 14:43:50 [INFO] ✅ Redis ping successful
+2026-03-06 14:43:50 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:44:09 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:44:09 [INFO] ✅ Redis connected
+2026-03-06 14:44:09 [INFO] ✅ Redis ping successful
+2026-03-06 14:44:09 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:44:22 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:44:22 [INFO] ✅ Redis connected
+2026-03-06 14:44:22 [INFO] ✅ Redis ping successful
+2026-03-06 14:44:22 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:44:52 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:44:52 [INFO] ✅ Redis connected
+2026-03-06 14:44:52 [INFO] ✅ Redis ping successful
+2026-03-06 14:44:52 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:47:16 [INFO] [FIREWALL] Login from IP: 10.42.0.45 (raw: 10.42.0.45) | X-Forwarded-For: undefined
+2026-03-06 14:47:34 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:47:34 [INFO] ✅ Redis connected
+2026-03-06 14:47:34 [INFO] ✅ Redis ping successful
+2026-03-06 14:47:34 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:47:34 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 14:50:21 [INFO] ✅ MySQL connected successfully
+2026-03-06 14:50:21 [INFO] ✅ Redis connected
+2026-03-06 14:50:21 [INFO] ✅ Redis ping successful
+2026-03-06 14:50:21 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 14:52:24 [INFO] [FIREWALL] Login from IP: 10.42.0.49 (raw: 10.42.0.49) | X-Forwarded-For: undefined
+2026-03-06 14:52:25 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.49 — ipset: ok
+2026-03-06 15:05:47 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:05:47 [INFO] ✅ Redis connected
+2026-03-06 15:05:47 [INFO] ✅ Redis ping successful
+2026-03-06 15:05:47 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 15:06:14 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:06:14 [INFO] ✅ Redis connected
+2026-03-06 15:06:14 [INFO] ✅ Redis ping successful
+2026-03-06 15:06:14 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 15:06:14 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 15:06:21 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:06:21 [INFO] ✅ Redis connected
+2026-03-06 15:06:21 [INFO] ✅ Redis ping successful
+2026-03-06 15:06:21 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 15:06:35 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:06:35 [INFO] ✅ Redis connected
+2026-03-06 15:06:35 [INFO] ✅ Redis ping successful
+2026-03-06 15:06:35 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 15:09:01 [INFO] [FIREWALL] Login from IP: 10.42.0.120 (raw: 10.42.0.120) | X-Forwarded-For: undefined
+2026-03-06 15:09:02 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.120 — ipset: ok
+2026-03-06 15:32:32 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:32:32 [INFO] ✅ Redis connected
+2026-03-06 15:32:32 [INFO] ✅ Redis ping successful
+2026-03-06 15:32:39 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":8754,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:32:39 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 15:32:44 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:32:44 [INFO] ✅ Redis connected
+2026-03-06 15:32:44 [INFO] ✅ Redis ping successful
+2026-03-06 15:32:56 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":10496,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:32:56 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 15:33:05 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:33:05 [INFO] ✅ Redis connected
+2026-03-06 15:33:05 [INFO] ✅ Redis ping successful
+2026-03-06 15:33:14 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":8988,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:34:36 [ERROR] Redis error {"error":""}
+2026-03-06 15:34:36 [ERROR] Redis error {"error":""}
+2026-03-06 15:51:37 [INFO] ✅ MySQL connected successfully
+2026-03-06 15:51:37 [INFO] ✅ Redis connected
+2026-03-06 15:51:37 [INFO] ✅ Redis ping successful
+2026-03-06 15:51:47 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":9786,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 15:51:47 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 16:02:13 [INFO] ✅ MySQL connected successfully
+2026-03-06 16:02:13 [INFO] ✅ Redis connected
+2026-03-06 16:02:13 [INFO] ✅ Redis ping successful
+2026-03-06 16:02:23 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":10906,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:02:23 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 16:02:58 [INFO] ✅ MySQL connected successfully
+2026-03-06 16:02:58 [INFO] ✅ Redis connected
+2026-03-06 16:02:58 [INFO] ✅ Redis ping successful
+2026-03-06 16:03:09 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":9856,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:08:47 [INFO] ✅ MySQL connected successfully
+2026-03-06 16:08:47 [INFO] ✅ Redis connected
+2026-03-06 16:08:47 [INFO] ✅ Redis ping successful
+2026-03-06 16:08:55 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":7734,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 16:09:17 [ERROR] Redis error {"error":""}
+2026-03-06 17:12:05 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:12:05 [INFO] ✅ Redis connected
+2026-03-06 17:12:05 [INFO] ✅ Redis ping successful
+2026-03-06 17:12:16 [ERROR] KafkaJSNonRetriableError
+  Caused by: KafkaJSConnectionError: Connection error: 
+    at Socket.onError (/home/sasikiransrinivas/Documents/MiniProjAnti/backend/node_modules/kafkajs/src/network/connection.js:210:23)
+    at Socket.emit (node:events:524:28)
+    at emitErrorNT (node:internal/streams/destroy:169:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:128:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {"name":"KafkaJSNumberOfRetriesExceeded","retriable":false,"retryCount":5,"retryTime":12656,"cause":{"name":"KafkaJSConnectionError","retriable":true,"broker":"localhost:9092","code":"ECONNREFUSED"}}
+2026-03-06 17:12:16 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 17:40:55 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:40:55 [INFO] ✅ Redis connected
+2026-03-06 17:40:55 [INFO] ✅ Redis ping successful
+2026-03-06 17:40:55 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 17:40:55 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 17:41:27 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:41:27 [INFO] ✅ Redis connected
+2026-03-06 17:41:27 [INFO] ✅ Redis ping successful
+2026-03-06 17:41:27 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-06 17:41:27 [INFO] ✅ Kafka Producer connected successfully
+2026-03-06 17:48:52 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:48:52 [INFO] ✅ Redis connected
+2026-03-06 17:48:52 [INFO] ✅ Redis ping successful
+2026-03-06 17:49:10 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:49:10 [INFO] ✅ Redis connected
+2026-03-06 17:49:10 [INFO] ✅ Redis ping successful
+2026-03-06 17:49:23 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:49:23 [INFO] ✅ Redis connected
+2026-03-06 17:49:23 [INFO] ✅ Redis ping successful
+2026-03-06 17:49:49 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:49:49 [INFO] ✅ Redis connected
+2026-03-06 17:49:49 [INFO] ✅ Redis ping successful
+2026-03-06 17:50:15 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:50:15 [INFO] ✅ Redis connected
+2026-03-06 17:50:15 [INFO] ✅ Redis ping successful
+2026-03-06 17:50:33 [INFO] ✅ MySQL connected successfully
+2026-03-06 17:50:33 [INFO] ✅ Redis connected
+2026-03-06 17:50:33 [INFO] ✅ Redis ping successful
+2026-03-06 17:50:51 [ERROR] Redis error {"error":""}
+2026-03-08 21:41:19 [INFO] ✅ MySQL connected successfully
+2026-03-08 21:41:19 [INFO] ✅ Redis connected
+2026-03-08 21:41:19 [INFO] ✅ Redis ping successful
+2026-03-08 21:41:19 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-08 21:41:28 [WARN] ⚠️  Kafka not available (Connection error: ) — audit logs will be skipped. Retrying in 30s...
+2026-03-08 21:55:43 [INFO] ✅ MySQL connected successfully
+2026-03-08 21:55:43 [INFO] ✅ Redis connected
+2026-03-08 21:55:43 [INFO] ✅ Redis ping successful
+2026-03-08 21:55:43 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-08 21:55:43 [INFO] ✅ Kafka Producer connected successfully
+2026-03-08 23:05:29 [INFO] ✅ MySQL connected successfully
+2026-03-08 23:05:29 [INFO] ✅ Redis connected
+2026-03-08 23:05:29 [INFO] ✅ Redis ping successful
+2026-03-08 23:05:29 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-08 23:05:29 [INFO] ✅ Kafka Producer connected successfully
+2026-03-08 23:09:24 [INFO] ✅ MySQL connected successfully
+2026-03-08 23:09:24 [INFO] ✅ Redis connected
+2026-03-08 23:09:24 [INFO] ✅ Redis ping successful
+2026-03-08 23:09:24 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-08 23:09:24 [INFO] ✅ Kafka Producer connected successfully
+2026-03-08 23:12:56 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-08 23:12:56 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-08 23:16:11 [INFO] ✅ MySQL connected successfully
+2026-03-08 23:16:11 [INFO] ✅ Redis connected
+2026-03-08 23:16:11 [INFO] ✅ Redis ping successful
+2026-03-08 23:16:11 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-08 23:16:11 [INFO] ✅ Kafka Producer connected successfully
+2026-03-09 19:45:37 [INFO] ✅ MySQL connected successfully
+2026-03-09 19:45:37 [INFO] ✅ Redis connected
+2026-03-09 19:45:37 [INFO] ✅ Redis ping successful
+2026-03-09 19:45:38 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-09 19:45:38 [INFO] ✅ Kafka Producer connected successfully
+2026-03-09 20:05:26 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-09 20:05:26 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-09 20:15:21 [INFO] [FIREWALL] Login from IP: 10.42.0.96 (raw: 10.42.0.96) | X-Forwarded-For: ::ffff:10.42.0.96
+2026-03-09 20:15:21 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.96 — ipset: ok
+2026-03-10 21:36:13 [INFO] ✅ MySQL connected successfully
+2026-03-10 21:36:13 [INFO] ✅ Redis connected
+2026-03-10 21:36:13 [INFO] ✅ Redis ping successful
+2026-03-10 21:36:13 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-10 21:36:13 [INFO] ✅ Kafka Producer connected successfully
+2026-03-10 21:37:07 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-10 21:37:07 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-10 21:39:01 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-10 21:39:01 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-10 21:44:08 [INFO] [FIREWALL] Login from IP: 10.42.0.52 (raw: 10.42.0.52) | X-Forwarded-For: ::ffff:10.42.0.52
+2026-03-10 21:44:08 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.52 — ipset: ok
+2026-03-10 21:47:13 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-10 21:47:13 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-10 21:47:50 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-10 21:47:50 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-10 21:51:21 [INFO] ✅ MySQL connected successfully
+2026-03-10 21:51:21 [INFO] ✅ Redis connected
+2026-03-10 21:51:21 [INFO] ✅ Redis ping successful
+2026-03-10 21:51:21 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-10 21:51:21 [INFO] ✅ Kafka Producer connected successfully
+2026-03-10 21:55:53 [INFO] ✅ MySQL connected successfully
+2026-03-10 21:55:53 [INFO] ✅ Redis connected
+2026-03-10 21:55:53 [INFO] ✅ Redis ping successful
+2026-03-10 21:55:53 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-10 21:55:53 [INFO] ✅ Kafka Producer connected successfully
+2026-03-10 21:57:12 [INFO] [FIREWALL] Login from IP: 10.42.0.52 (raw: 10.42.0.52) | X-Forwarded-For: ::ffff:10.42.0.52
+2026-03-10 21:57:12 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.52 — ipset: ok
+2026-03-11 10:19:49 [INFO] ✅ MySQL connected successfully
+2026-03-11 10:19:49 [INFO] ✅ Redis connected
+2026-03-11 10:19:49 [INFO] ✅ Redis ping successful
+2026-03-11 10:19:49 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-11 10:19:49 [INFO] ✅ Kafka Producer connected successfully
+2026-03-11 10:24:23 [INFO] [FIREWALL] Login from IP: 10.42.0.166 (raw: 10.42.0.166) | X-Forwarded-For: ::ffff:10.42.0.166
+2026-03-11 10:24:23 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.166 — ipset: ok
+2026-03-11 10:25:09 [INFO] [FIREWALL] Login from IP: 10.42.0.75 (raw: 10.42.0.75) | X-Forwarded-For: ::ffff:10.42.0.75
+2026-03-11 10:25:09 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.75 — ipset: ok
+2026-03-11 10:26:13 [INFO] [FIREWALL] Login from IP: 10.42.0.200 (raw: 10.42.0.200) | X-Forwarded-For: ::ffff:10.42.0.200
+2026-03-11 10:26:13 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.200 — ipset: ok
+2026-03-11 11:21:51 [INFO] ✅ MySQL connected successfully
+2026-03-11 11:21:51 [INFO] ✅ Redis connected
+2026-03-11 11:21:51 [INFO] ✅ Redis ping successful
+2026-03-11 11:21:51 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-11 11:21:51 [INFO] ✅ Kafka Producer connected successfully
+2026-03-12 19:29:52 [INFO] ✅ MySQL connected successfully
+2026-03-12 19:29:52 [INFO] ✅ Redis connected
+2026-03-12 19:29:52 [INFO] ✅ Redis ping successful
+2026-03-12 19:29:52 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-12 19:29:52 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-12 19:29:52 [INFO] ✅ Kafka Producer connected successfully
+2026-03-12 19:30:45 [INFO] ✅ MySQL connected successfully
+2026-03-12 19:30:45 [INFO] ✅ Redis connected
+2026-03-12 19:30:45 [INFO] ✅ Redis ping successful
+2026-03-12 19:30:45 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-12 19:30:45 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-12 19:30:45 [INFO] ✅ Kafka Producer connected successfully
+2026-03-12 19:31:29 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-12 19:31:29 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-12 19:32:48 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-12 19:32:48 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-12 19:42:05 [INFO] [FIREWALL] Login from IP: 10.42.0.125 (raw: 10.42.0.125) | X-Forwarded-For: ::ffff:10.42.0.125
+2026-03-12 19:42:05 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.125 — ipset: ok
+2026-03-12 19:50:33 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-12 19:50:33 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-12 19:50:44 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-12 19:50:44 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-12 19:50:54 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-12 19:50:54 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-12 21:45:53 [INFO] ✅ MySQL connected successfully
+2026-03-12 21:45:53 [INFO] ✅ Redis connected
+2026-03-12 21:45:53 [INFO] ✅ Redis ping successful
+2026-03-12 21:45:53 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-12 21:45:53 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-12 21:45:53 [INFO] ✅ Kafka Producer connected successfully
+2026-03-12 21:47:38 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-12 21:47:38 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-13 15:07:54 [INFO] ✅ MySQL connected successfully
+2026-03-13 15:07:54 [INFO] ✅ Redis connected
+2026-03-13 15:07:54 [INFO] ✅ Redis ping successful
+2026-03-13 15:07:54 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-13 15:07:54 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-13 15:07:54 [INFO] ✅ Kafka Producer connected successfully
+2026-03-13 15:12:36 [INFO] [FIREWALL] Login from IP: 10.42.0.200 (raw: 10.42.0.200) | X-Forwarded-For: ::ffff:10.42.0.200
+2026-03-13 15:12:36 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.200 — ipset: ok
+2026-03-13 15:24:25 [INFO] ✅ MySQL connected successfully
+2026-03-13 15:24:25 [INFO] ✅ Redis connected
+2026-03-13 15:24:25 [INFO] ✅ Redis ping successful
+2026-03-13 15:24:25 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-13 15:24:25 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-13 15:24:25 [INFO] ✅ Kafka Producer connected successfully
+2026-03-13 15:24:25 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-13 15:24:27 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-13 15:24:27 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-13 15:24:32 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-13 15:24:32 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-13 15:24:34 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-13 15:24:34 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-13 15:24:39 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 19:11:06 [INFO] ✅ MySQL connected successfully
+2026-03-16 19:11:06 [INFO] ✅ Redis connected
+2026-03-16 19:11:06 [INFO] ✅ Redis ping successful
+2026-03-16 19:11:06 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 19:11:06 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 19:11:06 [INFO] ✅ Kafka Producer connected successfully
+2026-03-16 19:11:19 [INFO] ✅ MySQL connected successfully
+2026-03-16 19:11:19 [INFO] ✅ Redis connected
+2026-03-16 19:11:19 [INFO] ✅ Redis ping successful
+2026-03-16 19:11:19 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 19:11:19 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 19:11:19 [INFO] ✅ Kafka Producer connected successfully
+2026-03-16 19:12:01 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-16 19:12:01 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-16 19:12:02 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-16 19:12:02 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-16 19:14:21 [INFO] ✅ MySQL connected successfully
+2026-03-16 19:14:21 [INFO] ✅ Redis connected
+2026-03-16 19:14:21 [INFO] ✅ Redis ping successful
+2026-03-16 19:14:21 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 19:14:21 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 19:14:21 [INFO] ✅ Kafka Producer connected successfully
+2026-03-16 19:14:28 [INFO] ✅ MySQL connected successfully
+2026-03-16 19:14:28 [INFO] ✅ Redis connected
+2026-03-16 19:14:28 [INFO] ✅ Redis ping successful
+2026-03-16 19:14:28 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 19:14:28 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 19:14:28 [INFO] ✅ Kafka Producer connected successfully
+2026-03-16 19:15:45 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-16 19:15:45 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-16 19:17:29 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-16 19:17:29 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-16 19:20:46 [INFO] [FIREWALL] Login from IP: 10.42.0.96 (raw: 10.42.0.96) | X-Forwarded-For: ::ffff:10.42.0.96
+2026-03-16 19:20:46 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.96 — ipset: ok
+2026-03-16 19:25:39 [INFO] [FIREWALL] Login from IP: 10.42.0.184 (raw: 10.42.0.184) | X-Forwarded-For: ::ffff:10.42.0.184
+2026-03-16 19:25:39 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.184 — ipset: ok
+2026-03-16 21:10:08 [INFO] ✅ MySQL connected successfully
+2026-03-16 21:10:08 [INFO] ✅ Redis connected
+2026-03-16 21:10:08 [INFO] ✅ Redis ping successful
+2026-03-16 21:10:08 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 21:10:08 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 21:10:08 [INFO] ✅ Kafka Producer connected successfully
+2026-03-16 21:11:11 [INFO] ✅ MySQL connected successfully
+2026-03-16 21:11:11 [INFO] ✅ Redis connected
+2026-03-16 21:11:11 [INFO] ✅ Redis ping successful
+2026-03-16 21:11:11 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 21:11:11 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 21:11:11 [INFO] ✅ Kafka Producer connected successfully
+2026-03-16 21:11:29 [INFO] ✅ MySQL connected successfully
+2026-03-16 21:11:29 [INFO] ✅ Redis connected
+2026-03-16 21:11:29 [INFO] ✅ Redis ping successful
+2026-03-16 21:11:29 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-16 21:11:29 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-16 21:11:29 [INFO] ✅ Kafka Producer connected successfully
+2026-03-18 12:34:38 [INFO] ✅ MySQL connected successfully
+2026-03-18 12:34:38 [INFO] ✅ Redis connected
+2026-03-18 12:34:38 [INFO] ✅ Redis ping successful
+2026-03-18 12:35:03 [INFO] ✅ MySQL connected successfully
+2026-03-18 12:35:03 [INFO] ✅ Redis connected
+2026-03-18 12:35:03 [INFO] ✅ Redis ping successful
+2026-03-18 12:36:02 [INFO] ✅ MySQL connected successfully
+2026-03-18 12:36:02 [INFO] ✅ Redis connected
+2026-03-18 12:36:02 [INFO] ✅ Redis ping successful
+2026-03-18 12:36:24 [INFO] ✅ MySQL connected successfully
+2026-03-18 12:36:24 [INFO] ✅ Redis connected
+2026-03-18 12:36:24 [INFO] ✅ Redis ping successful
+2026-03-21 10:26:52 [INFO] ✅ Redis connected
+2026-03-24 21:53:17 [INFO] ✅ MySQL connected successfully
+2026-03-24 21:53:17 [INFO] ✅ Redis connected
+2026-03-24 21:53:17 [INFO] ✅ Redis ping successful
+2026-03-24 21:53:17 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-24 21:53:17 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-24 21:53:18 [INFO] ✅ Kafka Producer connected successfully
+2026-03-24 21:53:39 [INFO] ✅ MySQL connected successfully
+2026-03-24 21:53:39 [INFO] ✅ Redis connected
+2026-03-24 21:53:39 [INFO] ✅ Redis ping successful
+2026-03-24 21:53:39 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-24 21:53:39 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-24 21:53:39 [INFO] ✅ Kafka Producer connected successfully
+2026-03-24 21:54:18 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 21:54:18 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 21:57:36 [INFO] ✅ MySQL connected successfully
+2026-03-24 21:57:36 [INFO] ✅ Redis connected
+2026-03-24 21:57:36 [INFO] ✅ Redis ping successful
+2026-03-24 21:57:36 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-24 21:57:36 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-24 21:57:36 [INFO] ✅ Kafka Producer connected successfully
+2026-03-24 21:57:55 [INFO] ✅ MySQL connected successfully
+2026-03-24 21:57:55 [INFO] ✅ Redis connected
+2026-03-24 21:57:55 [INFO] ✅ Redis ping successful
+2026-03-24 21:57:55 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-24 21:57:55 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-24 21:57:55 [INFO] ✅ Kafka Producer connected successfully
+2026-03-24 21:58:24 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 21:58:24 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 21:58:36 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 21:58:36 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:00:35 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:00:36 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:00:39 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-24 22:00:39 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-24 22:01:35 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:01:35 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:01:54 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:01:54 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:06:30 [INFO] [FIREWALL] Login from IP: 10.42.0.159 (raw: 10.42.0.159) | X-Forwarded-For: ::ffff:10.42.0.159
+2026-03-24 22:06:31 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.159 — ipset: ok
+2026-03-24 22:10:50 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:10:50 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:14:24 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:14:24 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:15:03 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:15:03 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 22:17:35 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 22:17:35 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 23:34:21 [INFO] ✅ MySQL connected successfully
+2026-03-24 23:34:21 [INFO] ✅ Redis connected
+2026-03-24 23:34:21 [INFO] ✅ Redis ping successful
+2026-03-24 23:34:21 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-24 23:34:21 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-24 23:34:21 [INFO] ✅ Kafka Producer connected successfully
+2026-03-24 23:34:31 [INFO] ✅ MySQL connected successfully
+2026-03-24 23:34:31 [INFO] ✅ Redis connected
+2026-03-24 23:34:31 [INFO] ✅ Redis ping successful
+2026-03-24 23:34:31 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-24 23:34:31 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-24 23:34:31 [INFO] ✅ Kafka Producer connected successfully
+2026-03-24 23:35:33 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-24 23:35:33 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-24 23:47:01 [INFO] [FIREWALL] Login from IP: 10.42.0.173 (raw: 10.42.0.173) | X-Forwarded-For: ::ffff:10.42.0.173
+2026-03-24 23:47:01 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.173 — ipset: ok
+2026-03-24 23:51:03 [INFO] [FIREWALL] Login from IP: 10.42.0.37 (raw: 10.42.0.37) | X-Forwarded-For: ::ffff:10.42.0.37
+2026-03-24 23:51:03 [INFO] [FIREWALL] ✅ Granted internet to 10.42.0.37 — ipset: ok
+2026-03-24 23:55:02 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: ::1
+2026-03-24 23:55:02 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-25 08:32:11 [INFO] ✅ MySQL connected successfully
+2026-03-25 08:32:11 [INFO] ✅ Redis connected
+2026-03-25 08:32:11 [INFO] ✅ Redis ping successful
+2026-03-25 08:32:11 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-25 08:32:11 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-25 08:32:11 [INFO] ✅ Kafka Producer connected successfully
+2026-03-25 08:37:14 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: ::1
+2026-03-25 08:37:14 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+
+2026-03-25 08:38:55 [INFO] ✅ MySQL connected successfully
+2026-03-25 08:38:55 [INFO] ✅ Redis connected
+2026-03-25 08:38:55 [INFO] ✅ Redis ping successful
+2026-03-25 08:38:55 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-25 08:38:55 [INFO] 🚀 Server running on http://localhost:5000 [development]
+2026-03-25 08:38:55 [INFO] ✅ Kafka Producer connected successfully
+2026-03-25 08:38:56 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-25 08:38:57 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-25 08:38:57 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-25 08:39:02 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-25 08:39:02 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-25 08:39:04 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+
+2026-03-25 08:39:04 [ERROR] [DNS Tracker] Tail process exited with code 1. Restarting in 5s...
+2026-03-25 08:39:09 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-25 08:39:09 [ERROR] [DNS Tracker] Tail error: sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+
+2026-03-25 08:39:11 [ERROR] [DNS Tracker] Tail error: sudo: a password is required
+

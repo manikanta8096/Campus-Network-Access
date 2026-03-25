@@ -1,0 +1,9 @@
+2026-03-12 18:55:21 [INFO] ✅ MySQL connected successfully
+2026-03-12 18:55:21 [INFO] ✅ Redis connected
+2026-03-12 18:55:21 [INFO] ✅ Redis ping successful
+2026-03-12 18:55:21 [INFO] [DNS Tracker] Starting dnsmasq log tail...
+2026-03-12 18:55:21 [INFO] 🚀 Server running on http://localhost:5000 [undefined]
+2026-03-12 18:55:21 [INFO] ✅ Kafka Producer connected successfully
+2026-03-12 18:55:36 [INFO] [FIREWALL] Login from IP: ::1 (raw: ::1) | X-Forwarded-For: undefined
+2026-03-12 18:55:36 [WARN] [FIREWALL] ❌ ipset grant FAILED for ::1: Command failed: sudo ipset add auth_users ::1 2>&1
+

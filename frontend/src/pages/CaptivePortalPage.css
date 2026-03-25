@@ -1,0 +1,165 @@
+/* =============================================
+   Captive Portal Landing Page – Light Minimal
+   ============================================= */
+
+.portal-root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #f0f4e8;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Remove heavy orbs */
+.portal-bg-orb {
+    display: none;
+}
+
+/* College name above card */
+.portal-college-name {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.portal-college-name h1 {
+    color: #8B0000;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+}
+
+.portal-college-name p {
+    color: #333;
+    font-size: 0.82rem;
+    margin: 0;
+}
+
+.portal-card {
+    max-width: 480px;
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #d0d7c8;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Blue header bar inside card */
+.portal-card-header {
+    background: #1a5eb8;
+    color: #fff;
+    text-align: center;
+    padding: 14px 16px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.portal-card-body {
+    padding: 28px 32px;
+    text-align: center;
+}
+
+.portal-logo {
+    margin-bottom: 16px;
+}
+
+.portal-logo img {
+    max-height: 70px;
+    object-fit: contain;
+}
+
+.portal-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 8px 0;
+    /* Override old gradient text */
+    background: none !important;
+    -webkit-text-fill-color: #1a1a1a !important;
+    background-clip: unset !important;
+}
+
+.portal-sub {
+    color: #444;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin: 0 0 24px 0;
+}
+
+.portal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.portal-actions .btn {
+    padding: 11px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    text-align: center;
+}
+
+.portal-actions .btn-primary {
+    background: #2d8c2d;
+    color: #fff;
+}
+
+.portal-actions .btn-primary:hover {
+    background: #236c23;
+}
+
+.portal-actions .btn-secondary {
+    background: #fff;
+    color: #1a5eb8;
+    border: 1px solid #1a5eb8;
+}
+
+.portal-actions .btn-secondary:hover {
+    background: #eef3fb;
+}
+
+.portal-features {
+    background: #f8f9f6;
+    border: 1px solid #dde;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.portal-feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.82rem;
+    color: #444;
+    padding: 4px 0;
+}
+
+.portal-feature svg {
+    color: #1a5eb8;
+    flex-shrink: 0;
+}
+
+.portal-footer {
+    font-size: 0.78rem;
+    color: #666;
+}
+
+.portal-footer a {
+    color: #1a5eb8;
+    text-decoration: none;
+}
+
+.portal-footer a:hover {
+    text-decoration: underline;
+}

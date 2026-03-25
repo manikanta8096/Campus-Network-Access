@@ -1,0 +1,15 @@
+[Unit]
+Description=Apache Kafka (Podman Container)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Restart only gives the container a kick — Podman manages the process
+ExecStart=/usr/bin/podman start -a kafka
+ExecStop=/usr/bin/podman stop kafka
+Restart=on-failure
+RestartSec=10s
+
+[Install]
+WantedBy=default.target
